@@ -1,0 +1,17 @@
+{
+  "name": "esp32-thermostat",
+  "version": "0.1.0",
+  "description": "ESP32-based thermostat with Bun CLI and Rust firmware",
+  "private": true,
+  "type": "module",
+  "workspaces": [
+    "protocol",
+    "cli"
+  ],
+  "scripts": {
+    "build:protocol": "cd protocol && bun run build",
+    "dev:cli": "cd cli && bun run dev",
+    "build:cli": "cd cli && bun run build"
+  },
+  "devDependencies": {}
+}

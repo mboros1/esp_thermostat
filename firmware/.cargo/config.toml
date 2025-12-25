@@ -1,0 +1,20 @@
+[build]
+target = "riscv32imc-esp-espidf"
+
+[target.riscv32imc-esp-espidf]
+linker = "ldproxy"
+runner = "espflash flash --monitor"
+rustflags = [
+    "--cfg", "espidf_time64",
+    "--cfg", "esp_idf_comp_mdns_enabled",
+]
+
+[unstable]
+build-std = ["std", "panic_abort"]
+
+[env]
+MCU="esp32c3"
+ESP_IDF_VERSION = "v5.3.3"
+# Enable ESP-IDF Component Manager for managed components (mDNS)
+ESP_IDF_COMPONENT_MANAGER = "true"
+

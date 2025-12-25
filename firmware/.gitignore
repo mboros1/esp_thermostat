@@ -1,0 +1,6 @@
+/.vscode
+/.embuild
+/target
+/build.log
+/sdkconfig
+/sdkconfig.old

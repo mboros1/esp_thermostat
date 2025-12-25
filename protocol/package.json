@@ -1,0 +1,23 @@
+{
+  "name": "@thermostat/protocol",
+  "version": "0.1.0",
+  "description": "JSON-RPC 2.0 protocol types and schemas",
+  "type": "module",
+  "exports": {
+    ".": "./src/schema.ts",
+    "./schema.json": "./dist/schema.json"
+  },
+  "scripts": {
+    "build": "bun run src/generate-schema.ts",
+    "watch": "bun run src/generate-schema.ts --watch",
+    "test:generate": "bun run src/generate-test-messages.ts"
+  },
+  "dependencies": {
+    "zod": "^3.23.8",
+    "zod-to-json-schema": "^3.23.3"
+  },
+  "devDependencies": {
+    "@types/node": "^22.9.1",
+    "typescript": "^5.6.3"
+  }
+}
